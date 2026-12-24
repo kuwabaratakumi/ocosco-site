@@ -5,3 +5,10 @@
 
 /assets/*
   Cache-Control: public, max-age=604800
+
+# 不動産工房うらわ様専用マニュアル：検索結果に出さない（画像も含む）
+/manual-urawa
+  X-Robots-Tag: noindex
+
+/assets/img/manual-urawa-*
+  X-Robots-Tag: noindex
