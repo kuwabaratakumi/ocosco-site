@@ -9,6 +9,7 @@ Cloudflare Pages でホスティングします。
 index.html        TOP
 about.html        会社概要（URLは /about）
 manual.html       お客様向けブロックエディターのマニュアル（URLは /manual、noindex）
+manual-urawa.html 不動産工房うらわ様用ブログの書き方（URLは /manual-urawa、noindex）
 404.html          ページが見つからないとき
 _redirects        旧WordPressのURLの転送（/service → / など）
 _headers          セキュリティヘッダー・キャッシュ
