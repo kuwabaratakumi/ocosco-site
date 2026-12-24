@@ -44,7 +44,19 @@
 .manual td:first-child { width: 36%; }
 .manual figure { margin: 0; }
 .manual .screen { margin: 2.4rem 0; }
-.manual .screen svg { display: block; width: 100%; height: auto; }
+.manual .screen a { display: block; position: relative; border: 1px solid #c3ced5; }
+.manual .screen img { display: block; width: 100%; }
+.manual .screen .num {
+  position: absolute;
+  width: 1.8rem;
+  margin: 0;
+  font-size: 1.2rem;
+  line-height: 1.8rem;
+  transform: translate(-50%, -50%);
+}
+@media (min-width: 768px) {
+  .manual .screen .num { width: 2.6rem; font-size: 1.5rem; line-height: 2.6rem; }
+}
 .manual figcaption { margin-top: 0.8rem; font-size: 1.3rem; }
 .manual .num {
   display: inline-block;
