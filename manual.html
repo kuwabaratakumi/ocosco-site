@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ブロックエディターの基本的な使い方 | OCOSCO LLC. オコスコ合同会社</title>
+  <meta name="description" content="WordPressのブロックエディターで、ホームページの文章や画像を更新する手順をまとめたマニュアルです。">
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://ocosco.com/manual">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="OCOSCO LLC.">
+  <meta property="og:title" content="ブロックエディターの基本的な使い方 | OCOSCO LLC.">
+  <meta property="og:description" content="WordPressのブロックエディターで、ホームページの文章や画像を更新する手順をまとめたマニュアルです。">
+  <meta property="og:url" content="https://ocosco.com/manual">
+  <meta property="og:image" content="https://ocosco.com/assets/img/ogp.jpg">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="/favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/manual.css">
+
+  <!-- Google Analytics (GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-C9V4CCE1EE"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-C9V4CCE1EE');
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <p class="site-header__logo">
+      <a href="/"><img src="/assets/img/logo-header-wh.png" alt="OCOSCO LLC." width="575" height="80"></a>
+    </p>
+    <nav class="global-nav" aria-label="グローバルナビ">
+      <ul>
+        <li><a href="/">TOP</a></li>
+        <li><a href="/about">会社概要</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="site-main">
+    <section class="bg-white">
+      <div class="inner">
+        <article class="manual">
+<p class="manual__label">ご利用マニュアル</p>
+<h1>ブロックエディターの基本的な使い方</h1>
+<p>ホームページの文章や画像を、ご自身で更新するための手順をまとめました。はじめての方は「公開中のページの文章を直す」から試してみてください。</p>
+<div class="note"><p>WordPressのバージョンやテーマ、プラグインによって、ボタンの名前や位置がこのページの説明と少し違うことがあります。</p>
+</div>
+<nav class="toc" aria-labelledby="contents"><h2 id="contents">目次</h2>
+<ul><li><a href="#about">ブロックとは</a></li>
+<li><a href="#screen">編集画面の見かた</a></li>
+<li><a href="#edit">公開中のページの文章を直す</a></li>
+<li><a href="#operate">ブロックを追加・移動・複製・削除する</a></li>
+<li><a href="#blocks">よく使うブロック</a></li>
+<li><a href="#save">プレビュー・保存・公開</a></li>
+<li><a href="#caution">さわる前に確認したいところ</a></li>
+<li><a href="#trouble">困ったときは</a></li>
+<li><a href="#check">公開前のチェックリスト</a></li>
+</ul></nav>
+<h2 id="about">ブロックとは</h2>
+<p>ブロックは、ページを組み立てる部品です。段落、見出し、画像、ボタンなどがそれぞれ1つのブロックになっていて、上から順に積み重ねるとページができあがります。</p>
+<p>直したい部品だけを選んで編集できるので、ほかの部分のレイアウトを崩しにくいのが特長です。</p>
+<h2 id="screen">編集画面の見かた</h2>
+<p>管理画面の「投稿」または「固定ページ」から記事を開くと、編集画面が表示されます。</p>
+<figure class="screen"><svg viewBox="0 0 640 400" role="img" aria-label="編集画面の配置図。上部の左側に追加ボタン、矢印、ドキュメント概観、右側に保存や公開のボタン、中央に本文、本文のブロックの上にブロックツールバー、右端に設定サイドバーがある"><rect x="1" y="1" width="638" height="398" rx="6" fill="#fff" stroke="#8a98a3" stroke-width="2"/><path d="M1 62H639M470 62V399" stroke="#8a98a3" stroke-width="2"/><rect x="14" y="16" width="30" height="30" rx="4" fill="#007a99"/><path d="M29 23v16M21 31h16" stroke="#fff" stroke-width="3"/><path d="M101 25l-8 7 8 7M93 32h20M133 25l8 7-8 7M141 32h-20" stroke="#4b5963" stroke-width="3" fill="none"/><path d="M198 23h22M204 32h16M204 41h16" stroke="#4b5963" stroke-width="3"/><rect x="548" y="16" width="78" height="30" rx="4" fill="#007a99"/><text x="587" y="37" text-anchor="middle" font-size="16" fill="#fff">保存</text><rect x="60" y="92" width="240" height="18" rx="3" fill="#8a98a3"/><rect x="60" y="138" width="210" height="34" rx="4" fill="#fff" stroke="#4b5963" stroke-width="2"/><rect x="74" y="148" width="22" height="14" rx="3" fill="#4b5963"/><rect x="112" y="148" width="22" height="14" rx="3" fill="#4b5963"/><rect x="150" y="148" width="22" height="14" rx="3" fill="#4b5963"/><rect x="188" y="148" width="22" height="14" rx="3" fill="#4b5963"/><rect x="226" y="148" width="22" height="14" rx="3" fill="#4b5963"/><rect x="54" y="184" width="366" height="66" fill="#eaf6fa" stroke="#007a99" stroke-width="2"/><rect x="68" y="200" width="335" height="9" rx="3" fill="#cbd5dc"/><rect x="68" y="224" width="250" height="9" rx="3" fill="#cbd5dc"/><rect x="60" y="278" width="350" height="9" rx="3" fill="#cbd5dc"/><rect x="60" y="302" width="330" height="9" rx="3" fill="#cbd5dc"/><rect x="60" y="326" width="350" height="9" rx="3" fill="#cbd5dc"/><rect x="60" y="350" width="190" height="9" rx="3" fill="#cbd5dc"/><rect x="488" y="84" width="56" height="12" rx="3" fill="#007a99"/><rect x="556" y="84" width="56" height="12" rx="3" fill="#cbd5dc"/><rect x="488" y="166" width="120" height="9" rx="3" fill="#cbd5dc"/><rect x="488" y="190" width="90" height="9" rx="3" fill="#cbd5dc"/><rect x="488" y="224" width="120" height="9" rx="3" fill="#cbd5dc"/><rect x="488" y="248" width="70" height="9" rx="3" fill="#cbd5dc"/><rect x="488" y="282" width="120" height="9" rx="3" fill="#cbd5dc"/><g><circle cx="64" cy="31" r="17" fill="#c2410c"/><text x="64" y="38" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">1</text></g><g><circle cx="164" cy="31" r="17" fill="#c2410c"/><text x="164" y="38" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">2</text></g><g><circle cx="243" cy="31" r="17" fill="#c2410c"/><text x="243" y="38" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">3</text></g><g><circle cx="436" cy="314" r="17" fill="#c2410c"/><text x="436" y="321" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">4</text></g><g><circle cx="294" cy="155" r="17" fill="#c2410c"/><text x="294" y="162" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">5</text></g><g><circle cx="555" cy="131" r="17" fill="#c2410c"/><text x="555" y="138" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">6</text></g><g><circle cx="522" cy="31" r="17" fill="#c2410c"/><text x="522" y="38" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">7</text></g></svg><figcaption>編集画面の配置（番号は下の表と対応しています）</figcaption></figure>
+<figure><table><thead><tr><th scope="col">場所</th><th scope="col">できること</th></tr></thead><tbody><tr><td><span class="num">1</span><strong>左上の「＋」</strong></td><td>追加できるブロックの一覧を開く</td></tr><tr><td><span class="num">2</span><strong>左上の矢印</strong></td><td>操作を元に戻す、やり直す</td></tr><tr><td><span class="num">3</span><strong>ドキュメント概観</strong>（左上の横線のアイコン）</td><td>ページ内のブロックを一覧で見る。選びにくいブロックもここから選べる</td></tr><tr><td><span class="num">4</span><strong>中央の本文</strong></td><td>文字を入力し、ブロックを並べる</td></tr><tr><td><span class="num">5</span><strong>ブロックツールバー</strong>（選んだブロックの上）</td><td>太字、リンク、移動、削除など、よく使う操作をする</td></tr><tr><td><span class="num">6</span><strong>設定サイドバー</strong>（右側）</td><td>「投稿」「固定ページ」のタブでページ全体を、「ブロック」のタブで選んだブロックを設定する</td></tr><tr><td><span class="num">7</span><strong>右上のボタン</strong></td><td>プレビュー、保存、公開をする</td></tr></tbody></table></figure>
+<h2 id="edit">公開中のページの文章を直す</h2>
+<p>いちばんよく使う操作です。営業時間やお知らせの修正は、この手順でできます。</p>
+<ol><li>管理画面の「固定ページ」または「投稿」を開き、直したいページのタイトルをクリックします。</li>
+<li>直したい文章をクリックし、文字を書き換えます。</li>
+<li>右上のプレビューで見た目を確認します。</li>
+<li>右上の「保存」をクリックします。</li>
+</ol>
+<div class="note"><p><strong>公開中のページは、「保存」を押すとすぐにホームページへ反映されます。</strong>古いバージョンでは、このボタンが「更新」と表示されます。</p>
+</div>
+<h2 id="operate">ブロックを追加・移動・複製・削除する</h2>
+<h3>追加する</h3>
+<ol><li>追加したい位置の前にある段落の末尾で、Enterキーを押します。</li>
+<li>新しい行の右側に出る「＋」をクリックします。</li>
+<li>使いたいブロックを選びます。見つからないときは、検索欄に「画像」「見出し」などと入力します。</li>
+</ol>
+<p>空の行に半角の「/」を入力し、続けて「見出し」のようにブロック名を入力しても追加できます。</p>
+<h3>移動する</h3>
+<p>ブロックをクリックし、ツールバーの上向き・下向きの矢印を押すと、1つずつ移動します。</p>
+<h3>複製・削除する</h3>
+<p>ブロックをクリックし、ツールバー右端の縦に並んだ3つの点（オプション）を開いて、「複製」または「削除」を選びます。同じ形のお知らせを増やすときは、複製して文字を書き換えると早くてきれいに仕上がります。</p>
+<div class="note"><p><strong>Enterと、Shift+Enterの違い</strong></p>
+<p>Enterを押すと、新しい段落ブロックに分かれます。同じ段落の中で改行だけしたいときは、Shiftキーを押しながらEnterを押します。</p>
+</div>
+<h2 id="blocks">よく使うブロック</h2>
+<figure><table><thead><tr><th scope="col">ブロック</th><th scope="col">使う場面</th></tr></thead><tbody><tr><td>段落</td><td>通常の文章</td></tr><tr><td>見出し</td><td>話題の区切り</td></tr><tr><td>リスト</td><td>箇条書き、手順</td></tr><tr><td>画像</td><td>写真、イラスト</td></tr><tr><td>ボタン</td><td>お問い合わせや予約ページへの案内</td></tr><tr><td>テーブル</td><td>営業時間、料金、会社概要</td></tr><tr><td>カラム</td><td>文章や画像の横並び</td></tr></tbody></table></figure>
+<h3>見出し</h3>
+<p>大きな話題にはH2、その中の小さな話題にはH3を使います。H2の下にいきなりH4を置くなど、順番を飛ばさないようにします。文字を大きくしたいだけのときは、見出しではなく段落の文字サイズを変えてください。</p>
+<h3>画像</h3>
+<ol><li>「画像」ブロックを追加し、「アップロード」または「メディアライブラリ」から画像を選びます。</li>
+<li>右側の設定で「代替テキスト」を入力します。</li>
+<li>必要に応じて、画像の下にキャプションを入力します。</li>
+</ol>
+<p>代替テキストは、画像を見られない方に内容を伝えるための文章です。「画像1」ではなく、「受付カウンターで案内するスタッフ」のように書きます。</p>
+<p>スマートフォンで撮った写真はサイズが大きく、そのまま載せると表示が遅くなることがあります。横幅1,600ピクセル程度に縮小してからアップロードするのがおすすめです。</p>
+<h3>リンクとボタン</h3>
+<p>文章にリンクを付けるときは、文字を選択してツールバーのリンクのアイコンをクリックし、URLを貼り付けます。「こちら」よりも「料金表を見る」のように、行き先がわかる言葉にします。</p>
+<p>目立たせたい案内には「ボタン」ブロックを使います。設定したあとは、プレビューで実際にクリックして行き先を確認してください。</p>
+<h3>テーブル</h3>
+<p>列と行の数を決めて「表を作成」をクリックし、文字を入力します。行や列は、ツールバーの表のアイコンからあとで増減できます。列が多いとスマートフォンで読みにくくなるため、3列程度までにします。</p>
+<h3>カラム</h3>
+<p>横に並べる数を選び、それぞれの枠の中にブロックを追加します。下の例は2列のカラムです。スマートフォンでは、通常は縦に並びます。</p>
+<div class="cols"><div><p><strong>左の列</strong></p>
+<p>ここに文章や画像を入れます。</p>
+</div>
+<div><p><strong>右の列</strong></p>
+<p>列ごとに別のブロックを入れられます。</p>
+</div>
+</div>
+<h2 id="save">プレビュー・保存・公開</h2>
+<figure><table><thead><tr><th scope="col">操作</th><th scope="col">どうなるか</th></tr></thead><tbody><tr><td><strong>下書き保存</strong></td><td>公開前の内容を保存する。ホームページには表示されない</td></tr><tr><td><strong>プレビュー</strong></td><td>公開後の見た目を確認する。タブレットやスマートフォンの幅でも確認できる</td></tr><tr><td><strong>公開</strong></td><td>新しいページをホームページに表示する。確認画面が出るので、もう一度「公開」を押す</td></tr><tr><td><strong>保存</strong>（公開中のページ）</td><td>変更をすぐにホームページへ反映する</td></tr></tbody></table></figure>
+<p>日時を決めて公開したいときは、右側の設定で公開日時を未来の日時に変えます。右上のボタンが「予約投稿」などの表示に変わるので、クリックして確定します。</p>
+<h2 id="caution">さわる前に確認したいところ</h2>
+<p>次の部分は、ほかのページやデザインにも影響することがあります。変更したいときは、先に当社の担当者へご相談ください。</p>
+<ul><li><strong>同期パターン</strong>：複数のページで共有している部品です。1か所を直すと、使っているすべてのページが変わります。</li>
+<li><strong>カスタムHTML、ショートコード</strong>：お問い合わせフォームや地図などを表示しています。1文字消えるだけで表示されなくなることがあります。</li>
+<li><strong>グループ、カラムの枠</strong>：中の文字や画像は自由に直せます。枠ごと削除すると、中身もまとめて消えます。</li>
+</ul>
+<h2 id="trouble">困ったときは</h2>
+<details><summary>間違えて消してしまった</summary><p>左上の「元に戻す」をクリックするか、Ctrl+Z（MacはCommand+Z）を押します。何度か押すと、さらに前の状態に戻ります。</p>
+</details>
+<details><summary>保存したあとで、前の内容に戻したい</summary><p>右側の設定で「投稿」または「固定ページ」のタブを開き、「リビジョン」をクリックします。過去の保存内容から戻したい時点を選んで復元します。リビジョンは、履歴がないページでは表示されません。</p>
+</details>
+<details><summary>右側の設定が消えた</summary><p>右上にある「設定」のアイコンをクリックすると、もう一度表示されます。</p>
+</details>
+<details><summary>保存したのにホームページが変わらない</summary><p>以前の表示がブラウザに残っていることがあります。Ctrl+F5（MacはCommand+Shift+R）で読み込み直してください。それでも変わらないときは、サーバーやプラグインのキャッシュが原因かもしれません。当社へご連絡ください。</p>
+</details>
+<details><summary>まだ見せたくないページを公開してしまった</summary><p>右側の設定でページのステータスを「下書き」に変えて保存すると、非公開に戻ります。</p>
+</details>
+<details><summary>ブロックに「無効なコンテンツ」などのエラーが出た</summary><p>そのまま保存せず、エラーが出ている画面を撮影して当社へお送りください。保存前であれば、ページを読み込み直すと最後に保存した状態に戻ります。</p>
+</details>
+<h2 id="check">公開前のチェックリスト</h2>
+<ul><li>誤字や、日付・金額・電話番号の間違いがない</li>
+<li>リンクとボタンの行き先が正しい</li>
+<li>画像に代替テキストを入れた</li>
+<li>掲載してよい写真を使っている（写っている方の了承、著作権）</li>
+<li>スマートフォンの幅でも読みやすい</li>
+</ul>
+<div class="note"><p><strong>解決しないときは、オコスコへご連絡ください</strong></p>
+<p>次の3つをお知らせいただくと、早くご案内できます。</p>
+<ul><li>対象ページのURL</li>
+<li>行った操作と、起きたこと</li>
+<li>画面の写真またはスクリーンショット</li>
+</ul><p>メール：<a href="mailto:t.kuwabara@ocosco.com">t.kuwabara@ocosco.com</a></p>
+</div>
+        </article>
+
+        <ul class="icon-menu">
+          <li><a href="/"><img src="/assets/img/icon-menu-top.png" alt="" width="300" height="300"><span>top</span></a></li>
+          <li><a href="/about"><img src="/assets/img/icon-menu-about.png" alt="" width="300" height="300"><span>会社概要</span></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="site-footer__logo" href="/"><img src="/assets/img/logo-footer.png" alt="OCOSCO LLC. オコスコ合同会社" width="300" height="66"></a>
+    <p class="site-footer__copy">Copyright © OCOSCO LLC. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>

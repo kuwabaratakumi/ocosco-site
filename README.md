@@ -8,11 +8,13 @@ Cloudflare Pages でホスティングします。
 ```
 index.html        TOP
 about.html        会社概要（URLは /about）
+manual.html       お客様向けブロックエディターのマニュアル（URLは /manual、noindex）
 404.html          ページが見つからないとき
 _redirects        旧WordPressのURLの転送（/service → / など）
 _headers          セキュリティヘッダー・キャッシュ
 robots.txt / sitemap.xml
 assets/css/style.css
+assets/css/manual.css マニュアルページ専用
 assets/js/main.js サービス画像のポップアップ
 assets/img/       画像一式（ogp.jpg 含む）
 ```

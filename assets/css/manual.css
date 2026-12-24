@@ -1,0 +1,72 @@
+@charset "UTF-8";
+/* マニュアルページ（/manual）専用 */
+.manual {
+  max-width: 720px;
+  margin: 0 auto;
+  font-size: 1.6rem;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+.manual a,
+.manual a:visited { color: #007a99; }
+.manual__label { color: #007a99; font-size: 1.4rem; font-weight: bold; }
+.manual h1 { margin: 0 0 2.4rem; font-size: 2.6rem; line-height: 1.4; }
+.manual h2 {
+  margin: 6.4rem 0 1.6rem;
+  padding-bottom: 0.8rem;
+  border-bottom: 2px solid var(--color-brand);
+  font-size: 2.2rem;
+  line-height: 1.4;
+}
+.manual h3 { margin: 3.6rem 0 0.8rem; font-size: 1.8rem; line-height: 1.5; }
+.manual h1, .manual h2, .manual h3 { word-break: auto-phrase; }
+.manual :is(h2, h3)[id] { scroll-margin-top: calc(var(--header-height) + 2rem); }
+.manual p + p { margin-top: 1.4rem; }
+.manual ul, .manual ol { margin: 1.4rem 0; padding-left: 2.4rem; }
+.manual ul { list-style: disc; }
+.manual li + li { margin-top: 0.6rem; }
+
+.manual .toc { margin-top: 3.2rem; }
+.manual .toc h2 { margin: 0; padding: 0; border: 0; font-size: 1.8rem; }
+.manual .toc ul { margin-top: 0.8rem; }
+
+.manual .note { margin: 2.4rem 0; padding: 2rem; background: #eef7fa; }
+.manual .note > :last-child { margin-bottom: 0; }
+
+.manual table { width: 100%; margin: 2rem 0; border-collapse: collapse; font-size: 1.5rem; }
+.manual th, .manual td {
+  padding: 1rem;
+  border: 1px solid #c3ced5;
+  text-align: left;
+  vertical-align: top;
+}
+.manual th { background: #eef7fa; }
+.manual td:first-child { width: 36%; }
+.manual figure { margin: 0; }
+.manual .screen { margin: 2.4rem 0; }
+.manual .screen svg { display: block; width: 100%; height: auto; }
+.manual figcaption { margin-top: 0.8rem; font-size: 1.3rem; }
+.manual .num {
+  display: inline-block;
+  width: 2.2rem;
+  margin-right: 0.6rem;
+  border-radius: 50%;
+  background: #c2410c;
+  color: #fff;
+  font-size: 1.3rem;
+  font-weight: bold;
+  line-height: 2.2rem;
+  text-align: center;
+}
+
+.manual .cols { display: grid; gap: 1.6rem; margin: 2rem 0; }
+.manual .cols > div { padding: 1.6rem; border: 1px dashed #8a98a3; }
+@media (min-width: 768px) {
+  .manual h1 { font-size: 3.2rem; }
+  .manual .cols { grid-template-columns: 1fr 1fr; }
+}
+
+.manual details { border-bottom: 1px solid #c3ced5; }
+.manual summary { padding: 1.4rem 0; font-weight: bold; cursor: pointer; }
+.manual summary:focus-visible { outline: 3px solid var(--color-brand); outline-offset: 2px; }
+.manual details p { padding: 0 0 1.6rem; }
